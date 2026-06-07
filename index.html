@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body
+    class="h-screen bg-[#0a699c] text-[#443f3f] flex justify-center items-center g"
+  >
+    <div class="container mx-auto flex justify-center">
+
+    
+        <div class="  w-100 bg-[#42d8ef] grid grid-cols-6 pb-3 rounded-[15px]">
+            <div class="col-span-6 flex flex-col gap-2 ">
+                <h1 class=" text-[25px] font-bold text-center border-b-2">Name & Number</h1>
+                <div class="input-box ">
+              <input
+                id="text"
+                type="text"
+                placeholder="enter name "
+                required
+                class="peer w-full rounded-[5px] py-3 px-5 bg-[#2c8de16c] text-black outline-none border-none"
+              />
+             
+                </div>
+                <div class="input-box ">
+              <input
+                id="number"
+                type="number"
+                placeholder="enter number"
+                required
+                class="peer w-full rounded-[5px] py-3 px-5 bg-[#2c8de16c] text-black outline-none border-none"
+              />
+                </div>
+                <button id="submit" onclick="handleClick ()" class="w-full py-3 text-white bg-[#971fae]">Submit</button>
+            </div>
+            
+           
+        </div>
+
+
+        <div class="w-125 bg-[#42d8ef] grid grid-cols-6 pb-3  ml-10 rounded-[10px]">
+            <div class="col-span-4 flex flex-col gap-2 border-r-2">
+                <h1 class=" text-[25px] font-bold text-center border-b-2">Name & Number</h1>
+                <div class="input-box ">
+              <input
+                id="nam"
+                type="text"
+                placeholder="enter name "
+                required
+                class="peer w-full rounded-[5px] py-3 px-5 bg-[#2c8de16c] text-black outline-none border-none"
+              />
+             
+                </div>
+                <div class="input-box ">
+              <input
+                id="num"
+                type="number"
+                placeholder="enter number"
+                required
+                class="peer w-full rounded-[5px] py-3 px-5 bg-[#2c8de16c] text-black outline-none border-none"
+              />
+                </div>
+                <button id="sub" onclick="handleClic ()" class="w-full py-3 text-white bg-[#971fae]">Submit</button>
+            </div>
+            
+            <div class="col-span-2 relative">
+                <h1   class=" text-[25px] font-bold text-center border-b-2">GPA</h1>
+                <div class="flex  w-full justify-center  ">
+                    <h1 class="absolute top-[50%]" id="gpa">result</h1>
+                </div>
+                
+            </div>
+        </div>
+       
+
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
